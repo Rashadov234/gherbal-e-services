@@ -8,11 +8,11 @@
 .section-nav a {
   color: var(--color-navy);
   text-decoration: none;
-  font-size: clamp(15px, 1.7vw, 22px);
+  font-size: clamp(14px, 1.4vw, 18px);
   font-weight: 700;
   display: grid;
   justify-items: center;
-  gap: 14px;
+  gap: 10px;
   text-align: center;
   line-height: 1.25;
 }
@@ -20,7 +20,7 @@
 /* The label carries the same teal accent bar as the section titles. */
 .section-nav-label {
   position: relative;
-  padding-inline-start: 13px;
+  padding-inline-start: 11px;
   font-weight: 800;
 }
 
@@ -30,14 +30,14 @@
   inset-inline-start: 0;
   top: 0.12em;
   bottom: 0.12em;
-  width: 4px;
+  width: 3px;
   border-radius: 3px;
   background: linear-gradient(var(--color-teal), var(--color-teal-light));
 }
 
 .section-nav-icon {
-  width: 60px;
-  height: 60px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   background: var(--color-pale);
   display: grid;
@@ -47,7 +47,7 @@
 }
 
 .section-nav svg {
-  width: 26px;
+  width: 22px;
 }
 
 .section-nav a:hover .section-nav-icon {
