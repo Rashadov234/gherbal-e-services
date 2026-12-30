@@ -1,0 +1,841 @@
+[
+  {
+    "id": 2,
+    "administrationIds": [
+      "social-security"
+    ],
+    "name": {
+      "en": "Electronic (automated) clearance certificate for employers",
+      "ar": "براءة الذمة الإلكترونية (الممكننة) لأصحاب العمل"
+    },
+    "launchDate": "2026-01-02",
+    "links": [
+      {
+        "url": "https://clearance.cnss.gov.lb/Auth/Login",
+        "label": {
+          "en": "Clearance certificate",
+          "ar": "براءة ذمة"
+        }
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Launch announced as of 2/1/2026; the first clearance certificate was issued the same day. The service link is not mentioned in the news item.",
+      "ar": "أُعلن إطلاقها ابتداءً من 2/1/2026 وسُلّمت أول براءة ذمة في اليوم نفسه. رابط الخدمة غير مذكور في الخبر."
+    },
+    "sources": [
+      {
+        "url": "https://www.imlebanon.org/2026/01/02/karaki234-2/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "administrationIds": [
+      "social-security"
+    ],
+    "name": {
+      "en": "Payment of contributions for special categories (retirees, mukhtars, voluntary subscribers, doctors) through money transfer companies and their apps",
+      "ar": "تسديد اشتراكات الفئات الخاصة (المتقاعدون، المخاتير، الاختياريون، الأطباء) عبر شركات تحويل الأموال وتطبيقاتها"
+    },
+    "launchDate": "2026-11-11",
+    "links": [],
+    "isLinkBroken": false,
+    "accessChannels": {
+      "en": "• OMT (at its centers and through the OMT Pay app)\n• BOB Finance (at its centers)\n• Whish Money (at its centers and through the partner app, according to the accompanying announcements)\n• Cash Plus (at its centers)",
+      "ar": "• OMT (عبر المراكز وتطبيق OMT Pay)\n• BOB Finance (عبر المراكز)\n• Whish Money (عبر المراكز والتطبيق الشريك بحسب الإعلانات المرافقة)\n• Cash Plus (عبر المراكز)"
+    },
+    "notes": {
+      "en": "Announced on 8/11 and launched on 11/11/2026. Payment is made through money transfer companies' apps or offices; a partially electronic service.",
+      "ar": "أُعلن عنها في 8/11 وأُطلقت في 11/11/2026. الدفع يتم عبر تطبيقات شركات تحويل الأموال أو مكاتبها؛ خدمة إلكترونية جزئياً."
+    },
+    "sources": [
+      {
+        "url": "https://www.imlebanon.org/2026/11/09/daman5654/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "administrationIds": [
+      "social-security"
+    ],
+    "name": {
+      "en": "Pilot phase of the service for submitting prior and late hospitalization approval requests remotely",
+      "ar": "المرحلة التجريبية لخدمة تقديم طلبات الموافقة الاستشفائية المسبقة والمؤخرة عن بُعد"
+    },
+    "launchDate": "2026-12-18",
+    "links": [],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Not yet finally adopted.",
+      "ar": "لم تُعتمد نهائياً بعد."
+    },
+    "sources": [
+      {
+        "url": "https://www.imlebanon.org/2026/12/18/social-security-karaki-3/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "administrationIds": [
+      "economy"
+    ],
+    "name": {
+      "en": "More than 20 fully electronic services (consumer complaints, fuel station and tanker services, re-testing of goods, customs declaration transactions, etc.) through the Consumer Protection portal and the Ministry's app",
+      "ar": "إتاحة أكثر من 20 خدمة إلكترونية بالكامل (شكاوى المستهلكين، خدمات محطات المحروقات والصهاريج، إعادة تحليل البضائع، معاملات البيانات الجمركية...) عبر بوابة حماية المستهلك وتطبيق الوزارة"
+    },
+    "launchDate": "2026-01-13",
+    "links": [
+      {
+        "url": "https://consumer-protection.economy.gov.lb",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "App: MoET Digital Services. The Ministry announced the digitization of intellectual property services during the first quarter of 2026.",
+      "ar": "التطبيق: MoET Digital Services. أعلنت الوزارة رقمنة خدمات الملكية الفكرية خلال الربع الأول 2026."
+    },
+    "sources": [
+      {
+        "url": "https://enmaeya.com/en/news/69660fdc3d23c23e9e1a910d-new-e-services-to-simplify-government-procedures-in-lebanon",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "administrationIds": [
+      "economy"
+    ],
+    "name": {
+      "en": "Digital system for registering intellectual property (trademarks, patents, industrial designs, copyright)",
+      "ar": "النظام الرقمي لتسجيل الملكية الفكرية (علامات تجارية، براءات اختراع، تصاميم صناعية، حقوق مؤلف)"
+    },
+    "launchDate": "2026-11-18",
+    "links": [
+      {
+        "url": "https://ipr.economy.gov.lb/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Supported by UNDP with Canadian funding. Electronic payment of fees and digital certificates are planned for a later stage.",
+      "ar": "بدعم UNDP وتمويل كندي. الدفع الإلكتروني للرسوم والشهادات الرقمية مخطط لها لاحقاً."
+    },
+    "sources": [
+      {
+        "url": "https://www.undp.org/lebanon/press-releases/lebanon-launches-new-digital-intellectual-property-registration-system-support-businesses-and-innovators",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "administrationIds": [
+      "economy"
+    ],
+    "name": {
+      "en": "National Trade Help Desk for small and medium enterprises",
+      "ar": "المكتب الوطني للمساعدة التجارية (National Trade Help Desk) للمؤسسات الصغيرة والمتوسطة"
+    },
+    "launchDate": "2026-02-16",
+    "links": [
+      {
+        "url": "https://helpdesk.economy.gov.lb/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": [
+      {
+        "url": "https://www.undp.org/lebanon/press-releases/lebanon-launches-national-trade-help-desk-support-micro-small-and-medium-enterprises",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "administrationIds": [
+      "civil-status"
+    ],
+    "name": {
+      "en": "Electronic individual and family civil registry extracts",
+      "ar": "إخراج القيد الإفرادي والعائلي الإلكتروني"
+    },
+    "launchDate": "2026-04-04",
+    "links": [
+      {
+        "url": "https://www.dgcs.gov.lb/arabic/ekhraj-al-kaid-electronic",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": [
+      {
+        "url": "https://www.lebanon24.com/news/lebanon/1507650/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "administrationIds": [
+      "omsar"
+    ],
+    "name": {
+      "en": "“Dawlati” platform – the official unified portal for government services",
+      "ar": "منصة \"دولتي\" – البوابة الإلكترونية الرسمية الموحّدة لخدمات الدولة"
+    },
+    "launchDate": "2026-07-14",
+    "links": [
+      {
+        "url": "https://dawlati.gov.lb",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Phase one: 12 digital services (agriculture, tourism, IDAL, Council for the South), plus a guide to the procedures of more than 2,700 services.",
+      "ar": "المرحلة الأولى: 12 خدمة رقمية (الزراعة، السياحة، إيدال، مجلس الجنوب)، إضافة إلى دليل إجراءات لأكثر من 2,700 خدمة."
+    },
+    "sources": [
+      {
+        "url": "https://www.mtv.com.lb/news/1717169",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "administrationIds": [
+      "education",
+      "omsar"
+    ],
+    "name": {
+      "en": "Electronic payment of colloquium exam fees",
+      "ar": "الدفع الإلكتروني لرسوم امتحانات الكولوكيوم"
+    },
+    "launchDate": "2026-07-29",
+    "links": [
+      {
+        "url": "https://dghe.mehe.gov.lb/login?ReturnUrl=%2F",
+        "label": {
+          "en": "DGHE",
+          "ar": "DGHE"
+        }
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Payment by card through the NetCommerce gateway, in coordination with the Ministry of Finance.",
+      "ar": "الدفع بالبطاقة عبر بوابة NetCommerce بالتنسيق مع وزارة المالية."
+    },
+    "sources": [
+      {
+        "url": "https://www.lebanondebate.com/article/863514-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D9%83%D9%88%D9%84%D9%88%D9%83%D9%8A%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "administrationIds": [
+      "displaced"
+    ],
+    "name": {
+      "en": "Official digital platform of the Ministry of the Displaced (following up on and updating existing files and uploading documents)",
+      "ar": "المنصة الرقمية الرسمية لوزارة المهجرين (متابعة الملفات السابقة وتحديثها ورفع المستندات)"
+    },
+    "launchDate": "2026-08-13",
+    "links": [
+      {
+        "url": "https://mod.lexzur.com/mod/public/home",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Does not accept new applications; remains available until 31/12/2026.",
+      "ar": "لا تستقبل طلبات جديدة، وتبقى متاحة حتى 31/12/2026."
+    },
+    "sources": [
+      {
+        "url": "https://www.ad-dawra.com/2026/08/13/82424/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "administrationIds": [
+      "industry"
+    ],
+    "name": {
+      "en": "E-services platform for industrial licenses and certificates",
+      "ar": "منصة الخدمات الإلكترونية للتراخيص والشهادات الصناعية"
+    },
+    "launchDate": "2026-10-31",
+    "links": [
+      {
+        "url": "https://eservices.industry.gov.lb/services.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Supported by UNDP with Canadian funding.",
+      "ar": "بدعم UNDP وتمويل كندي."
+    },
+    "sources": [
+      {
+        "url": "https://www.imlebanon.org/2026/10/31/joe-issa-khoury-45/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "administrationIds": [
+      "general-security"
+    ],
+    "name": {
+      "en": "“Maak” platform: residency renewals, entry visa applications, requests for official statements (and passport renewal at a later stage)",
+      "ar": "منصة \"معك\": تجديد الإقامات، طلبات تأشيرات الدخول، طلب الإفادات (وتجديد جوازات السفر لاحقاً)"
+    },
+    "launchDate": "2026-11-12",
+    "links": [
+      {
+        "url": "https://eservices.general-security.gov.lb/Account/Login?ReturnUrl=%2F",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "In cooperation with BLOM Bank and Mastercard.",
+      "ar": "بالتعاون مع بنك لبنان والمهجر وماستركارد."
+    },
+    "sources": [
+      {
+        "url": "https://www.lbcgroup.tv/news/lebanon/967653/ar",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "administrationIds": [
+      "technology-ai"
+    ],
+    "name": {
+      "en": "“SABIL” platform for mapping and simplifying government procedures using artificial intelligence",
+      "ar": "منصة \"سبيل\" (SABIL) لرسم الإجراءات الحكومية وتبسيطها بالذكاء الاصطناعي"
+    },
+    "launchDate": "2026-10-21",
+    "links": [
+      {
+        "url": "https://sabil.mitai.gov.lb/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Not yet finally adopted.",
+      "ar": "لم تُعتمد نهائياً بعد."
+    },
+    "sources": [
+      {
+        "url": "https://www.lebanese-forces.com/2026/10/21/شحادة-259/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "administrationIds": [
+      "labor"
+    ],
+    "name": {
+      "en": "“Rased” electronic inspection platform",
+      "ar": "منصة \"راصد\" للتفتيش الإلكتروني"
+    },
+    "launchDate": "2026-11-28",
+    "links": [],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "“Rased” is an internal system for Ministry of Labor inspectors; it has no direct public link.",
+      "ar": "منصة «راصد» نظام داخلي خاص بمفتشي وزارة العمل ولا يتوفر لها رابط عام مباشر للجمهور"
+    },
+    "sources": [
+      {
+        "url": "https://www.almanar.com.lb/article/1399292/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "administrationIds": [
+      "agriculture",
+      "omsar"
+    ],
+    "name": {
+      "en": "Registration of factories producing food of plant origin",
+      "ar": "تسجيل مصانع الاغذية من منشأ نباتي"
+    },
+    "launchDate": "2026-10-12",
+    "links": [
+      {
+        "url": "https://dawlati.gov.lb",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": [
+      {
+        "url": "https://dawlati.gov.lb/%d8%aa%d9%82%d8%af%d9%8a%d9%85-%d8%af%d9%88%d9%84%d8%aa%d9%8a-%d8%a7%d9%84%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "Online submission of vacancy declarations and the residence deduction",
+      "ar": "تقديم تصاريح الشغور وتنزيل السكن إلكترونياً"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/TaxDocument/Documents/BPT/Shoughour.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 18,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "E-services platform for forms",
+      "ar": "منصة الخدمات الإلكترونية للنماذج"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/Namazej.aspx?type=TOC/1000",
+        "label": null
+      }
+    ],
+    "isLinkBroken": true,
+    "accessChannels": null,
+    "notes": {
+      "en": "Not working",
+      "ar": "لا تعمل"
+    },
+    "sources": []
+  },
+  {
+    "id": 19,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "Online inquiry and payment of the built property tax",
+      "ar": "الإستعلام والدفع الإلكتروني لضريبة الأملاك المبنية"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://taxinquiry.finance.gov.lb/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 20,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "“Inquiry – My Tax” service: view taxes, fees and fines due, and pay them online or print them",
+      "ar": "خدمة \"استعلام – ضريبتي\": الاطلاع على الضرائب والرسوم والغرامات المتوجبة وتسديدها إلكترونياً أو طباعتها"
+    },
+    "launchDate": "2026-02-06",
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/Loginmob.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "For taxpayers registered online.",
+      "ar": "للمكلفين المسجلين إلكترونياً."
+    },
+    "sources": [
+      {
+        "url": "https://sawti.com.lb/lebanon/118937/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "Taxpayer's tax account",
+      "ar": "الحساب الضريبي للمكلف"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/Loginstp.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 22,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "Income tax calculation",
+      "ar": "إحتساب ضريبة الدخل"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/TaxCalculationIncRates.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 23,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "Viewing the retirement pension statement",
+      "ar": "الاطلاع على افادة المعاش التقاعدي"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://eservices.finance.gov.lb/retiredinfo.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 24,
+    "administrationIds": [
+      "finance"
+    ],
+    "name": {
+      "en": "“Voice of Finance” digital media platform (with a digital persona that interacts with the public)",
+      "ar": "منصة «صوت المالية» الإعلامية الرقمية (بشخصية رقمية للتفاعل مع الجمهور)"
+    },
+    "launchDate": "2026-09-13",
+    "links": [
+      {
+        "url": "https://www.facebook.com/MOFLebanon/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "A communication platform, not a transaction service.",
+      "ar": "منصة تواصل وليست خدمة معاملات."
+    },
+    "sources": [
+      {
+        "url": "https://www.aleqaria.com.eg/post/details/349989/%D9%84%D8%A8%D9%86%D8%A7%D9%86-06264",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "administrationIds": [
+      "land-registry"
+    ],
+    "name": {
+      "en": "Relaunch of the LRC app: transaction tracking, requests for property statements, estimated fee calculation, notifications of changes to property records",
+      "ar": "إعادة تفعيل تطبيق LRC: تتبّع المعاملات، طلبات إفادات الملكية، احتساب الرسوم التقريبية، إشعارات حركة القيود"
+    },
+    "launchDate": "2026-10-13",
+    "links": [
+      {
+        "url": "https://www.lrc.gov.lb",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "The app is on Google Play and the App Store under the name “Land Registry Cadastre Lebanon”.",
+      "ar": "التطبيق على Google Play وApp Store باسم \"Land Registry Cadastre Lebanon\"."
+    },
+    "sources": [
+      {
+        "url": "https://www.imlebanon.org/2026/10/13/lrc-2/",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "administrationIds": [
+      "port-of-beirut"
+    ],
+    "name": {
+      "en": "Electronic payment methods for port fees (through the banking network and the NetCommerce app by credit card), alongside payment at the port's cash desks\nNeo – Bank Audi, OMT, Whish Money, BoB Finance, MTM / Ria, and NetCommerce",
+      "ar": "وسائل دفع إلكترونية لتسديد رسوم المرفأ (عبر الشبكة المصرفية وتطبيق NetCommerce بالبطاقات الائتمانية)، إلى جانب الدفع على صناديق المرفأ\nNeo – بنك عودة، وOMT، وWhish Money، وBoB Finance وMTM / Ria، وNetCommerce"
+    },
+    "launchDate": "2026-07-28",
+    "links": [
+      {
+        "url": "https://www.portdebeyrouth.com",
+        "label": null
+      },
+      {
+        "url": "https://cama.portdebeyrouth.com/CAMA/",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "The payment methods are listed on the port's official platform or on the CAMA collection app. The administration announced that more payment methods will be added gradually.",
+      "ar": "الوسائل معروضة على المنصة الرسمية للمرفأ أو على تطبيق التحصيل CAMA. أعلنت الإدارة أن وسائل دفع إضافية ستُضاف تباعاً."
+    },
+    "sources": [
+      {
+        "url": "https://www.elnashra.com/news/show/1776557/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A3%D8%B7%D9%84%D9%82%D8%AA-%D9%88%D8%B3%D8%A7%D8%A6%D9%84-%D8%AF%D9%81%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "administrationIds": [
+      "beirut-water"
+    ],
+    "name": {
+      "en": "Payment of 2026 subscription fees and settlement of arrears through the collector, the Establishment's cash desks, OMT centers, or the Establishment's website",
+      "ar": "تسديد بدلات 2026 وتسوية المتأخرات عبر الجابي، أو صناديق المؤسسة، أو مراكز OMT، أو موقع المؤسسة الإلكتروني"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://ebml.gov.lb/login.php?lang=en&lang=ar",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": [
+      {
+        "url": "https://ebml.gov.lb/news.php?id=102&lang=ar",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "administrationIds": [
+      "labor"
+    ],
+    "name": {
+      "en": "Application to recruit foreign workers",
+      "ar": "طلب استقدام أجانب"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://www.labor.gov.lb/LandingEserviceNew.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 29,
+    "administrationIds": [
+      "labor"
+    ],
+    "name": {
+      "en": "Recruitment offices",
+      "ar": "مكاتب الاستقدام"
+    },
+    "launchDate": null,
+    "links": [
+      {
+        "url": "https://www.labor.gov.lb/LoginPage.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": []
+  },
+  {
+    "id": 30,
+    "administrationIds": [
+      "labor"
+    ],
+    "name": {
+      "en": "Electronic payment portal",
+      "ar": "بوابة الدفع الإلكتروني"
+    },
+    "launchDate": "2025-06-10",
+    "links": [
+      {
+        "url": "https://www.labor.gov.lb/OnlineGeneralPayment.aspx",
+        "label": null
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": null,
+    "sources": [
+      {
+        "url": "https://omsar.gov.lb/digital-transformation-ar/digital-enablers-and-automation-ar/payment-gateway-ar/",
+        "label": null
+      },
+      {
+        "url": "https://enmaeya.com/ar/news/68e37c455605583a82b3a398-lebanon-launches-its-new-e-payment-gateway",
+        "label": null
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "administrationIds": [
+      "alfa"
+    ],
+    "name": {
+      "en": "Buy prepaid lines (regular and premium) and MBB internet lines online and activate an eSIM instantly, remotely, through the alfa app or website, using a Lebanese ID or passport",
+      "ar": "شراء الخطوط المسبقة الدفع (العادية والمميزة) وخطوط الإنترنت MBB إلكترونياً وتفعيل شريحة eSIM فوراً عن بُعد عبر تطبيق ألفا أو موقعها الإلكتروني، باستخدام بطاقة الهوية أو جواز السفر"
+    },
+    "launchDate": "2026-10-28",
+    "links": [
+      {
+        "url": "https://www.alfa.com.lb",
+        "label": {
+          "en": "alfa",
+          "ar": "ألفا"
+        }
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Open to any Lebanese citizen in Lebanon or abroad: create an account, verify identity with face recognition, pay online, then activate the eSIM instantly. Holders of foreign passports will be included at a later stage.",
+      "ar": "متاحة لأي لبناني داخل لبنان أو خارجه: إنشاء حساب، التحقق من الهوية والتعرّف على الوجه، الدفع الإلكتروني ثم تفعيل الشريحة فوراً. ستشمل الخدمة لاحقاً حاملي جوازات السفر الأجنبية."
+    },
+    "sources": [
+      {
+        "url": "https://www.tayyar.org/News/Lebanon/746617/_guid=746617",
+        "label": {
+          "en": "alfa launches a fully digital way to buy lines with instant eSIM activation",
+          "ar": "ألفا تطلق تجربة رقمية متكاملة لشراء الخطوط مع تفعيل فوري لشريحة eSIM"
+        }
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "administrationIds": [
+      "touch"
+    ],
+    "name": {
+      "en": "Digital Onboarding: buy a prepaid line and activate an eSIM directly through the touch app, without visiting customer service centers",
+      "ar": "الاشتراك الرقمي المتكامل (Digital Onboarding): شراء خط مدفوع سلفاً وتفعيل شريحة eSIM مباشرة عبر تطبيق تاتش دون زيارة مراكز خدمة الزبائن"
+    },
+    "launchDate": "2026-10-23",
+    "links": [
+      {
+        "url": "https://apps.apple.com/us/app/touch-lebanon/id544355269",
+        "label": {
+          "en": "touch app",
+          "ar": "تطبيق تاتش"
+        }
+      }
+    ],
+    "isLinkBroken": false,
+    "accessChannels": null,
+    "notes": {
+      "en": "Demonstrated to the Minister of Telecommunications on 21/10/2026 and officially launched on 23/10/2026. Existing touch customers can also swap their physical SIM for an eSIM through the app.",
+      "ar": "عُرضت الخدمة على وزير الاتصالات في 21/10/2026 وأُطلقت رسمياً في 23/10/2026. يمكن لمشتركي تاتش الحاليين أيضاً استبدال الشريحة العادية بشريحة eSIM عبر التطبيق."
+    },
+    "sources": [
+      {
+        "url": "https://waradalan.com/archives/75045",
+        "label": {
+          "en": "touch launches Digital Onboarding to buy and activate eSIMs through its app",
+          "ar": "تاتش تطلق خدمة الاشتراك الرقمي المتكامل لشراء وتفعيل eSIM عبر التطبيق"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+.section-nav {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding-block: 30px 34px;
+}
+
+.section-nav a {
+  color: var(--color-navy);
+  text-decoration: none;
+  font-size: clamp(14px, 1.6vw, 19px);
+  font-weight: 700;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.section-nav-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-pale);
+  display: grid;
+  place-items: center;
+  color: var(--color-teal-dark);
+  transition: 0.3s var(--ease-smooth);
+}
+
+.section-nav svg {
+  width: 26px;
+}
+
+.section-nav a:hover .section-nav-icon {
+  background: var(--color-teal);
+  color: #fff;
+  transform: translateY(-4px);
+}

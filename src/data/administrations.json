@@ -1,0 +1,138 @@
+[
+  {
+    "id": "social-security",
+    "name": {
+      "en": "National Social Security Fund",
+      "ar": "الصندوق الوطني للضمان الاجتماعي"
+    },
+    "logo": "/logos/social-security.webp"
+  },
+  {
+    "id": "economy",
+    "name": {
+      "en": "Ministry of Economy and Trade",
+      "ar": "وزارة الاقتصاد والتجارة"
+    },
+    "logo": "/logos/economy.webp"
+  },
+  {
+    "id": "civil-status",
+    "name": {
+      "en": "Ministry of Interior and Municipalities – General Directorate of Civil Status",
+      "ar": "وزارة الداخلية والبلديات – المديرية العامة للأحوال الشخصية"
+    },
+    "logo": "/logos/civil-status.webp"
+  },
+  {
+    "id": "omsar",
+    "name": {
+      "en": "Office of the Minister of State for Administrative Reform (OMSAR)",
+      "ar": "وزارة الدولة لشؤون التنمية الإدارية"
+    },
+    "logo": "/logos/omsar.webp"
+  },
+  {
+    "id": "education",
+    "name": {
+      "en": "Ministry of Education and Higher Education",
+      "ar": "وزارة التربية والتعليم العالي"
+    },
+    "logo": "/logos/education.webp"
+  },
+  {
+    "id": "displaced",
+    "name": {
+      "en": "Ministry of the Displaced",
+      "ar": "وزارة المهجرين"
+    },
+    "logo": "/logos/displaced.webp"
+  },
+  {
+    "id": "industry",
+    "name": {
+      "en": "Ministry of Industry",
+      "ar": "وزارة الصناعة"
+    },
+    "logo": "/logos/industry.webp"
+  },
+  {
+    "id": "general-security",
+    "name": {
+      "en": "General Directorate of General Security",
+      "ar": "المديرية العامة للأمن العام"
+    },
+    "logo": "/logos/general-security.webp"
+  },
+  {
+    "id": "technology-ai",
+    "name": {
+      "en": "Office of the Minister of State for Technology and Artificial Intelligence",
+      "ar": "وزارة الدولة لشؤون التكنولوجيا والذكاء الاصطناعي"
+    },
+    "logo": "/logos/technology-ai.webp"
+  },
+  {
+    "id": "labor",
+    "name": {
+      "en": "Ministry of Labor",
+      "ar": "وزارة العمل"
+    },
+    "logo": "/logos/labor.webp"
+  },
+  {
+    "id": "agriculture",
+    "name": {
+      "en": "Ministry of Agriculture",
+      "ar": "وزارة الزراعة"
+    },
+    "logo": "/logos/agriculture.webp"
+  },
+  {
+    "id": "finance",
+    "name": {
+      "en": "Ministry of Finance",
+      "ar": "وزارة المالية"
+    },
+    "logo": "/logos/finance.webp"
+  },
+  {
+    "id": "land-registry",
+    "name": {
+      "en": "Ministry of Finance – General Directorate of Land Registry and Cadastre",
+      "ar": "وزارة المالية – المديرية العامة للشؤون العقارية"
+    },
+    "logo": "/logos/land-registry.webp"
+  },
+  {
+    "id": "port-of-beirut",
+    "name": {
+      "en": "Port of Beirut Authority (Gestion et Exploitation du Port de Beyrouth)",
+      "ar": "إدارة واستثمار مرفأ بيروت"
+    },
+    "logo": "/logos/port-of-beirut.webp"
+  },
+  {
+    "id": "beirut-water",
+    "name": {
+      "en": "Beirut and Mount Lebanon Water Establishment",
+      "ar": "مؤسسة مياه بيروت وجبل لبنان"
+    },
+    "logo": "/logos/beirut-water.webp"
+  },
+  {
+    "id": "alfa",
+    "name": {
+      "en": "Ministry of Telecommunications – alfa (MIC1)",
+      "ar": "وزارة الاتصالات – شركة ألفا"
+    },
+    "logo": "/logos/alfa.webp"
+  },
+  {
+    "id": "touch",
+    "name": {
+      "en": "Ministry of Telecommunications – touch (MIC2)",
+      "ar": "وزارة الاتصالات – شركة تاتش"
+    },
+    "logo": "/logos/touch.webp"
+  }
+]

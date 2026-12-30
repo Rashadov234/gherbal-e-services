@@ -1,0 +1,229 @@
+/* ---------- Design tokens ---------- */
+
+:root {
+  --color-navy: #1e3a5f;
+  --color-teal: #0c9fc1;
+  --color-teal-light: #5bb2c6;
+  --color-teal-dark: #0a7f9c;
+  --color-pale: #e8f4f8;
+  --color-red: #c25b5b;
+  --color-violet: #9a89cf;
+  --color-gold: #d9a441;
+  --color-muted: #56657a;
+  --color-border: #e3ebf0;
+  --gradient-button: linear-gradient(135deg, #0a86a5, #2f9db8);
+  --ease-smooth: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+
+/* ---------- Base elements ---------- */
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-padding-top: 46px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--color-navy);
+  color-scheme: light;
+  font:
+    16px/1.6 Cairo,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+
+a {
+  color: var(--color-teal-dark);
+  font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1 {
+  font-size: clamp(32px, 4.2vw, 50px);
+  line-height: 1.14;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(22px, 2.4vw, 28px);
+  line-height: 1.3;
+  font-weight: 800;
+  padding-inline-start: 15px;
+  position: relative;
+}
+
+h2::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.2em;
+  bottom: 0.2em;
+  width: 5px;
+  border-radius: 3px;
+  background: linear-gradient(var(--color-teal), var(--color-teal-light));
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+  max-width: 1288px;
+  margin: auto;
+  padding-inline: max(16px, 2vw);
+}
+
+/* ---------- Shared building blocks ---------- */
+
+.muted-text {
+  color: var(--color-muted);
+  margin-top: 6px;
+}
+
+.primary-button {
+  background: var(--gradient-button);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 99px;
+  min-height: 44px;
+  padding: 8px 22px;
+  box-shadow: 0 5px 14px #0c9fc13d;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+}
+
+.primary-button:active {
+  transform: scale(0.96);
+}
+
+.pill-button {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 99px;
+  min-height: 44px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.pill-button:hover {
+  border-color: var(--color-teal);
+  color: var(--color-teal-dark);
+}
+
+.pill-button:disabled {
+  opacity: 0.5;
+}
+
+.panel {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: clamp(16px, 2vw, 26px);
+  box-shadow: 0 4px 14px #1e3a5f0d;
+}
+
+/* The colored line on top of a panel. Set --accent-color on the element to change its color. */
+.panel::before,
+.summary-card::before,
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px -1px auto;
+  height: 18px;
+  border-top: 5px solid;
+  border-radius: 18px 18px 0 0;
+  border-color: var(--accent-color, var(--color-teal));
+  mask: linear-gradient(to right, #000, transparent);
+  pointer-events: none;
+}
+
+[dir='rtl'] :is(.panel, .summary-card, .service-card)::before {
+  mask: linear-gradient(to left, #000, transparent);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 3px;
+}
+
+/* ---------- Accessibility ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- Page frame ---------- */
+
+.top-bar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 28px;
+  background: var(--color-navy);
+}
+
+.page-content {
+  display: grid;
+  gap: 22px;
+  padding-bottom: 64px;
+}
