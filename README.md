@@ -32,7 +32,7 @@ public/logos/            Administration logos
 src/
   main.jsx               Starts the app
   App.jsx                Puts the page together
-  config.js              Language and chart year
+  config.js              Language (from the address) and chart year
   components/            One folder per part of the page, with its own CSS
     Hero/                Title and the four summary numbers
     SectionNav/          Shortcuts with round icons
@@ -79,6 +79,6 @@ src/
 
 **Change a text:** edit `src/i18n/en.js` (and `ar.js`).
 
-**Show the page in Arabic:** set `LANGUAGE` to `'ar'` in `src/config.js`. The layout switches to right-to-left.
+**Languages:** the page is in English at `/en/` and in Arabic at `/ar/` (right-to-left). Any other address goes to the browser's language. The link in the top bar switches between them. `vercel.json` serves both addresses on Vercel.
 
 **Change the chart year:** edit `CHART_YEAR` in `src/config.js`.

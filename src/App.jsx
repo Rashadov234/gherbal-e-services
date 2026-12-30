@@ -8,6 +8,10 @@ import SectionNav from './components/SectionNav/SectionNav.jsx';
 import ServiceList from './components/ServiceList/ServiceList.jsx';
 import { useServiceCards } from './hooks/useServiceCards.js';
 import { useServiceFilters } from './hooks/useServiceFilters.js';
+import { LANGUAGE, languageUrl } from './config.js';
+import { t } from './i18n/index.js';
+
+const otherLanguage = LANGUAGE === 'ar' ? 'en' : 'ar';
 
 export default function App() {
   const {
@@ -36,7 +40,19 @@ export default function App() {
 
   return (
     <>
-      <div className="top-bar" aria-hidden="true" />
+      <div className="top-bar">
+        <div className="container top-bar-content">
+          <a
+            className="language-link"
+            href={languageUrl(otherLanguage)}
+            hrefLang={otherLanguage}
+            lang={otherLanguage}
+            onClick={(event) => (event.currentTarget.href = languageUrl(otherLanguage))}
+          >
+            {t('otherLanguage')}
+          </a>
+        </div>
+      </div>
       <Hero services={visibleServices} />
       <SectionNav />
 

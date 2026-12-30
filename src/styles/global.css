@@ -222,6 +222,27 @@ h2::before {
   background: var(--color-navy);
 }
 
+.top-bar-content {
+  height: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.language-link {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.language-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
 .page-content {
   display: grid;
   gap: 22px;

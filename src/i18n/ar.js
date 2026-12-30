@@ -9,6 +9,7 @@ export default {
   navAdministrations: 'الإدارات',
   navMonths: 'بحسب الشهر',
   navServices: 'كل الخدمات',
+  otherLanguage: 'English',
 
   // Search and filter
   filtersTitle: 'بحث وتصفية',
