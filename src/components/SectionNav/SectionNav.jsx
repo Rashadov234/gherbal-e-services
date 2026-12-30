@@ -14,7 +14,7 @@ export default function SectionNav() {
     <nav className="section-nav container">
       {sections.map(({ href, label, icon }) => (
         <a key={href} href={href}>
-          <span>{label}</span>
+          <span className="section-nav-label">{label}</span>
           <span className="section-nav-icon">
             <Icon name={icon} />
           </span>
